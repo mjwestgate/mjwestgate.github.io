@@ -27,7 +27,7 @@ website:
     search: true
 format:
   html:
-    theme: [litera, custom.scss]
+    theme: [litera, custom.scss, about.scss]
     css: styles.css
     monofont: Fira Code
     highlight-style: arrow
